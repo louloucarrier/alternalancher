@@ -1,0 +1,14 @@
+{
+  "id": "1.12.2",
+  "type": "release",
+  "time": "2017-09-18T08:39:46+00:00",
+  "releaseTime": "2017-09-18T08:39:46+00:00",
+  "jar": "net/minecraft/server/1.12.2/server-1.12.2-bundled.jar",
+  "arguments": {
+    "game": [],
+    "jvm": []
+  },
+  "mainClass": "",
+  "minimumLauncherVersion": 13,
+  "libraries": []
+}

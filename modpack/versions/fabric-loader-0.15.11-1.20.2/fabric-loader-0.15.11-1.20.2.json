@@ -1,0 +1,49 @@
+{
+  "id": "fabric-loader-0.15.11-1.20.2",
+  "time": "2024-05-03T15:43:58+02:00",
+  "releaseTime": "2024-05-03T15:43:58+02:00",
+  "type": "release",
+  "minimumLauncherVersion": 0,
+  "inheritsFrom": "1.20.2",
+  "libraries": [
+    {
+      "name": "org.ow2.asm:asm:9.6",
+      "url": "https://fabricmc.forgecdn.net/"
+    },
+    {
+      "name": "org.ow2.asm:asm-analysis:9.6",
+      "url": "https://fabricmc.forgecdn.net/"
+    },
+    {
+      "name": "org.ow2.asm:asm-commons:9.6",
+      "url": "https://fabricmc.forgecdn.net/"
+    },
+    {
+      "name": "org.ow2.asm:asm-tree:9.6",
+      "url": "https://fabricmc.forgecdn.net/"
+    },
+    {
+      "name": "org.ow2.asm:asm-util:9.6",
+      "url": "https://fabricmc.forgecdn.net/"
+    },
+    {
+      "name": "net.fabricmc:sponge-mixin:0.13.3+mixin.0.8.5",
+      "url": "https://fabricmc.forgecdn.net/"
+    },
+    {
+      "name": "net.fabricmc:intermediary:1.20.2",
+      "url": "https://fabricmc.forgecdn.net/"
+    },
+    {
+      "name": "net.fabricmc:fabric-loader:0.15.11",
+      "url": "https://fabricmc.forgecdn.net/"
+    }
+  ],
+  "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+  "arguments": {
+    "game": [],
+    "jvm": [
+      "-DFabricMcEmu= net.minecraft.client.main.Main "
+    ]
+  }
+}
